@@ -1,6 +1,7 @@
 """
-Computational Modelling and Thermodynamic Analysis of Waste Heat
-Recovery in Data Centers Using an Organic Rankine Cycle.
+Computational Modeling and Thermodynamic Analysis of 
+Organic Rankine Cycle-Based Waste Heat Recovery in Data 
+Centers
 
 This script implements a steady-state computational screening model
 of a subcritical Organic Rankine Cycle (ORC) using R1233zd(E) to
